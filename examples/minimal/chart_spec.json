@@ -1,0 +1,16 @@
+{
+  "chart_type": "bar",
+  "x_column": "condition",
+  "y_columns": ["control", "treatment"],
+  "series_labels": {"control": "Control", "treatment": "Treatment"},
+  "error_columns": {"control": "control_sd", "treatment": "treatment_sd"},
+  "error_meaning": "SD (synthetic values supplied for interface demonstration)",
+  "x_label": "Condition",
+  "y_label": "Response (a.u.)",
+  "title": "Synthetic grouped-bar example",
+  "stem": "figure",
+  "width_in": 6.4,
+  "height_in": 4.0,
+  "dpi": 300,
+  "example": true
+}

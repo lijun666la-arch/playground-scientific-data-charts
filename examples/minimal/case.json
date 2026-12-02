@@ -1,0 +1,16 @@
+{
+  "case_id": "synthetic-minimal-001",
+  "example": true,
+  "source_version": "synthetic-v1",
+  "output_contract": {
+    "case_id": "string",
+    "status": "success | partial | failed",
+    "main_result": "object",
+    "artifacts": "array",
+    "sources": "array",
+    "uncertainty": "array",
+    "change_records": "array",
+    "data_mapping": "relative path",
+    "export_checks": "relative path"
+  }
+}
